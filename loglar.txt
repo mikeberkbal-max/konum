@@ -1,0 +1,13 @@
+--- Yeni Tiklama ---
+Zaman: 20-02-2026 14:55:51
+IP: ::1
+Cihaz: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+HASSAS KONUM (GPS): https://www.google.com/maps?q=41.0157,29.1481
+-----------------------
+--- YENİ KURBAN ---
+IP: ::1
+Şehir (Tahmini): Tespit edilemedi
+Cihaz: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+Tarih: 20-02-2026 14:58:46
+TAM KONUM (GPS): https://www.google.com/maps?q=41.0157,29.1481
+--------------------------
